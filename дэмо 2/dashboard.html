@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Личный кабинет — Учусь.РФ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+<div class="card" style="text-align:center;padding:12px 20px">
+    <a href="dashboard.html" class="logo" style="justify-content:center;font-size:22px"><i class="bi bi-mortarboard-fill"></i> Учусь.РФ</a>
+    <span class="text-light" style="display:block;margin-top:4px">Здравствуйте, <span id="user-name"></span>!</span>
+</div>
+
+<div class="slider">
+    <button type="button" class="slider-btn prev" aria-label="Назад"><i class="bi bi-chevron-left"></i></button>
+    <div class="slides">
+        <img src="images/photo1.jpg" class="slide active" alt="Фото 1" width="390" height="180" onerror="this.src='images/hero-training.png'">
+        <img src="images/photo2.jpg" class="slide" alt="Фото 2" width="390" height="180" onerror="this.src='images/hero-training.png'">
+        <img src="images/photo3.jpg" class="slide" alt="Фото 3" width="390" height="180" onerror="this.src='images/hero-training.png'">
+        <img src="images/photo4.jpg" class="slide" alt="Фото 4" width="390" height="180" onerror="this.src='images/hero-training.png'">
+    </div>
+    <button type="button" class="slider-btn next" aria-label="Вперёд"><i class="bi bi-chevron-right"></i></button>
+    <div class="slider-dots">
+        <button type="button" class="dot active" aria-label="1"></button>
+        <button type="button" class="dot" aria-label="2"></button>
+        <button type="button" class="dot" aria-label="3"></button>
+        <button type="button" class="dot" aria-label="4"></button>
+    </div>
+</div>
+
+<div class="card">
+    <h2><i class="bi bi-person-circle"></i> Личный кабинет</h2>
+
+    <h3><i class="bi bi-journal-text"></i> История заявок</h3>
+    <div class="app-list" id="app-list"></div>
+
+    <div class="nav-bar" style="margin-top:16px">
+        <a href="new_application.html"><i class="bi bi-plus-circle"></i> Новая заявка</a>
+        <a href="#" onclick="logout();return false"><i class="bi bi-box-arrow-right"></i> Выйти</a>
+    </div>
+</div>
+
+<script src="js/db.js"></script>
+<script src="js/app.js"></script>
+<script src="script.js"></script>
+<script>initDashboard();</script>
+</body>
+</html>

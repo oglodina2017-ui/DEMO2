@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Заявка — Учусь.РФ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+<div class="hero-banner">
+    <img src="images/hero-training.png" style="width:100%;display:block" alt="Онлайн-обучение">
+</div>
+
+<div class="card" style="text-align:center;padding:12px 20px">
+    <a href="dashboard.html" class="logo" style="justify-content:center;font-size:22px"><i class="bi bi-mortarboard-fill"></i> Учусь.РФ</a>
+</div>
+
+<div class="card">
+    <h2><i class="bi bi-file-earmark-plus"></i> Оформление заявки</h2>
+    <div id="app-error" class="alert alert-error" hidden>
+        <i class="bi bi-exclamation-circle"></i> <span></span>
+    </div>
+    <form id="app-form">
+        <div class="field">
+            <label>Вид курса</label>
+            <select name="course" required>
+                <option value="">— выберите курс —</option>
+            </select>
+        </div>
+        <div class="field">
+            <label>Дата начала (ДД.ММ.ГГГГ)</label>
+            <div class="input-wrap">
+                <i class="bi bi-calendar3"></i>
+                <input type="text" name="date" id="date-input" placeholder="ДД.ММ.ГГГГ" pattern="\d{2}\.\d{2}\.\d{4}" required maxlength="10">
+            </div>
+        </div>
+        <div class="field">
+            <label>Способ оплаты</label>
+            <select name="payment" required>
+                <option value="Картой онлайн">Картой онлайн</option>
+                <option value="Наличными">Наличными</option>
+                <option value="Безналичный расчёт">Безналичный расчёт</option>
+            </select>
+        </div>
+        <button type="submit" class="btn"><i class="bi bi-send"></i> Отправить заявку</button>
+    </form>
+    <a class="link" href="dashboard.html"><i class="bi bi-arrow-left"></i> Личный кабинет</a>
+</div>
+
+<script src="js/db.js"></script>
+<script src="js/app.js"></script>
+<script src="script.js"></script>
+<script>initApplication();</script>
+</body>
+</html>
